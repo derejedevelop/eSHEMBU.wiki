@@ -11,5 +11,3 @@
 ![First page aftere login](https://github.com/derejedevelop/eSHEMBU/blob/master/product/media/productImages/FirstPageAfterLogin.JPG)
 
 
-## Next image shows home page after login which includes a search method.
-![Home page after login](https://github.com/derejedevelop/eSHEMBU/blob/master/product/media/productImages/HomePageAfterLogIn.JPG)
